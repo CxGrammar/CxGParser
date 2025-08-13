@@ -1,0 +1,28 @@
+## Editor
+# .vscode/
+# .cursor/
+.idea/
+.texpadtmp
+.DS_Store
+
+## Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.mypy_cache/
+.pytest_cache/
+.ropeproject/
+*.egg-info/
+.ipynb_checkpoints/
+
+## CxGParser
+logs/
+cache/
+dist/
+build/
+*.egg-info/
+*.egg
+*.whl
+*.tar.gz
+*.zip
