@@ -1,3 +1,6 @@
+import warnings
+warnings.filterwarnings("ignore", category=UserWarning)
+
 from cxglearner.utils.utils_config import DefaultConfigs
 from cxglearner.config.config import Config
 from cxglearner.utils.utils_log import init_logger
