@@ -14,4 +14,5 @@ clean:
 	rm -rf build
 	rm -rf *.egg-info
 	rm -rf .eggs
+	rm -rf dist
 	find . -type d -name "__pycache__" -exec rm -r {} +

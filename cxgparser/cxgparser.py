@@ -13,6 +13,7 @@ import sys
 import curses
 import textwrap
 import argparse
+from pathlib import Path
 
 
 def clear_screen():
@@ -487,6 +488,9 @@ def main():
     
     # Initialize config and parser
     config = Config(DefaultConfigs.eng)
+    cache_dir = Path.home() / ".cache" / "cxgrammar"
+    cache_dir.mkdir(exist_ok=True)
+    config.experiment.log_path = cache_dir / "cxgparser.log"
     logger = init_logger(config)
 
     # Use relative path from the project root or let Parser handle the default path
